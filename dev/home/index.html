@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0c0c0e" />
+    <meta name="description" content="Parley 聽會議、影片或面前的人說話，同步給你原文與中文字幕，也能用接近講者的聲音唸出來。打開瀏覽器就能用。" />
+    <link rel="icon" href="/parley/dev/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/parley/dev/apple-touch-icon.png" />
+    <title>Parley — 即時口譯</title>
+    <script type="module" crossorigin src="/parley/dev/assets/600-DxxMJ19_.js"></script>
+    <link rel="stylesheet" crossorigin href="/parley/dev/assets/600-BFhOfWdP.css">
+    <link rel="stylesheet" crossorigin href="/parley/dev/assets/home-BhvgWO4O.css">
+  </head>
+  <body>
+    <div class="w">
+      <nav>
+        <a class="mark" href="./"><img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='88%2096%20344%20340'%3e%3cpath%20d='M220%20170%20H366%20a52%2052%200%200%201%2052%2052%20V324%20a52%2052%200%200%201%20-52%2052%20H251.2%20L168%20422.8%20V222%20a52%2052%200%200%201%2052%20-52%20Z'%20stroke-linejoin='round'%20fill='none'%20stroke='%2377756f'%20stroke-width='16'/%3e%3cpath%20d='M148%20104%20H294%20a52%2052%200%200%201%2052%2052%20V258%20a52%2052%200%200%201%20-52%2052%20H179.2%20L96%20356.8%20V156%20a52%2052%200%200%201%2052%20-52%20Z'%20stroke-linejoin='round'%20fill='%23f2f0ec'/%3e%3cpath%20transform='translate(156.9%20282)%20scale(0.19%20-0.19)'%20d='M48%200V32L195%2045H230L381%2032V0ZM146%200Q148%2085%20148.0%20170.5Q148%20256%20148%20342V393Q148%20479%20148.0%20564.5Q148%20650%20146%20735H270Q269%20651%20268.5%20565.0Q268%20479%20268%20393V323Q268%20250%20268.5%20168.0Q269%2086%20270%200ZM208%20299V333H316Q386%20333%20429.0%20357.0Q472%20381%20492.5%20423.0Q513%20465%20513%20520Q513%20609%20469.0%20654.5Q425%20700%20335%20700H208V735H339Q490%20735%20558.5%20678.0Q627%20621%20627%20520Q627%20458%20596.0%20408.0Q565%20358%20497.5%20328.5Q430%20299%20319%20299ZM48%20704V735H208V691H195Z'%20fill='%230c0c0e'/%3e%3c/svg%3e" alt="" />Parley</a>
+        <div class="links">
+          <a href="#how">運作方式</a>
+          <a href="#spec">規格</a>
+          <a href="https://github.com/s05061343/parley/releases">更新紀錄</a>
+          <a class="btn sm" href="../">開啟 Parley</a>
+        </div>
+      </nav>
+      <header class="hero">
+        <div>
+          <div class="eyebrow">即時口譯・網頁版</div>
+          <h1 class="serif">對方說完，<br />中文已經在畫面上。</h1>
+          <p class="lede">Parley 聽會議、影片或面前的人說話，同步給你原文與中文字幕，也能用接近講者的聲音唸出來。打開瀏覽器就能用。</p>
+          <div class="acts"><a class="btn" href="../">開啟 Parley</a><a class="ghost" href="#how">兩分鐘設定</a></div>
+          <div class="note">使用 Google Gemini 免費額度，不需綁定信用卡。</div>
+        </div>
+        <div class="phone"><img src="/parley/dev/assets/app-live-CTKBLeGM.jpg" alt="Parley 翻譯中的畫面：英文原文與中文譯文" width="390" height="844" /></div>
+      </header>
+    </div>
+    <div class="band">
+      <div class="w">
+        <div class="pair">
+          <div><div class="cap">講者</div><div class="en">Revenue grew twelve percent compared to last quarter, mainly driven by the new product line.</div></div>
+          <div><div class="cap">你看到的</div><div class="zh serif">營收比上一季成長百分之十二，<br />主要來自新產品線。</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="w">
+      <section class="sec" id="how">
+        <h2 class="serif">運作方式</h2>
+        <div class="steps">
+          <div class="step"><div class="n">01</div><h3 class="serif">選聲音來源</h3><p>線上會議選「會議／系統聲音」，分享畫面時勾選「分享音訊」。面對面交談就用麥克風。</p></div>
+          <div class="step"><div class="n">02</div><h3 class="serif">字幕即時出現</h3><p>原文在上、譯文在下，新句子從底部平順捲上來。開會時也能把字幕拉成浮動小視窗。</p></div>
+          <div class="step"><div class="n">03</div><h3 class="serif">開多久都行</h3><p>每段連線約 15 分鐘上限，Parley 會在背景接手下一段，並補送前 4 秒的聲音。</p></div>
+        </div>
+      </section>
+      <section class="sec" id="spec">
+        <h2 class="serif">規格</h2>
+        <dl class="spec">
+          <div class="row"><dt>費用</dt><dd>Parley 免費。翻譯使用你自己的 Gemini API Key，免費層不收費。</dd></div>
+          <div class="row"><dt>聲音來源</dt><dd>麥克風（電腦、手機）<br />分頁或會議聲音（電腦版 Chrome、Edge）<br />整個系統聲音（Windows、ChromeOS，分享整個螢幕時）</dd></div>
+          <div class="row"><dt>目標語言</dt><dd>18 種，含繁體中文、簡體中文、英文、日文、韓文</dd></div>
+          <div class="row"><dt>譯音</dt><dd>接近講者原聲、預設音色，或關閉</dd></div>
+          <div class="row"><dt>資料去向</dt><dd>沒有 Parley 伺服器，聲音直接送往 Google。API Key 存在本機；用 Google 登入時，存在你雲端硬碟的隱藏資料夾。</dd></div>
+          <div class="row"><dt>限制</dt><dd>手機瀏覽器抓不到其他 App 的聲音，只能用麥克風。免費層有用量上限，用完會暫停，不會扣款。</dd></div>
+        </dl>
+      </section>
+      <section class="end"><h2 class="serif">下一場會議，開著它。</h2><a class="btn" href="../">開啟 Parley</a></section>
+      <footer>
+        <div>Parley・翻譯由 Google Gemini 提供</div>
+        <div><a href="https://s05061343.github.io/parley/">正式版</a><a href="https://s05061343.github.io/parley/dev/">開發版</a><a href="https://github.com/s05061343/parley/releases">更新紀錄</a></div>
+      </footer>
+    </div>
+  </body>
+</html>
